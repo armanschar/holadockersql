@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+npm-debug.log*
+
+# Archivos de entorno
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Volúmenes de Docker
+mysql_data/
